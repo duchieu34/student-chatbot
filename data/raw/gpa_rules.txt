@@ -1,0 +1,77 @@
+QUY ĐỊNH TÍNH ĐIỂM GPA - TRƯỜNG ĐẠI HỌC
+Phòng Đào tạo | Áp dụng từ năm học 2024-2025
+
+===========================================================
+THANG ĐIỂM VÀ QUY ĐỔI
+===========================================================
+
+Trường áp dụng đồng thời thang điểm 10 và thang điểm chữ (A, B, C, D, F).
+
+Bảng quy đổi điểm:
+  Điểm số (10)  | Điểm chữ | Điểm chất lượng (hệ 4)
+  -------------|----------|------------------------
+  9.0 - 10.0   | A+       | 4.0
+  8.5 - 8.9    | A        | 4.0
+  8.0 - 8.4    | B+       | 3.5
+  7.0 - 7.9    | B        | 3.0
+  6.5 - 6.9    | C+       | 2.5
+  5.5 - 6.4    | C        | 2.0
+  5.0 - 5.4    | D+       | 1.5
+  4.0 - 4.9    | D        | 1.0
+  Dưới 4.0     | F        | 0.0
+
+===========================================================
+CÔNG THỨC TÍNH GPA
+===========================================================
+
+GPA học kỳ = Tổng(điểm chất lượng × số tín chỉ của mỗi môn) / Tổng số tín chỉ đã đăng ký trong học kỳ
+
+GPA tích lũy = Tổng(điểm chất lượng × số tín chỉ, tính từ học kỳ 1 đến hiện tại) / Tổng số tín chỉ đã đăng ký tích lũy
+
+Ví dụ tính GPA học kỳ:
+  - Toán cao cấp (3 tín chỉ): 7.5 điểm = B = 3.0 → đóng góp 3 × 3.0 = 9.0
+  - Lập trình C++ (4 tín chỉ): 8.5 điểm = A = 4.0 → đóng góp 4 × 4.0 = 16.0
+  - Tiếng Anh (2 tín chỉ): 6.0 điểm = C = 2.0 → đóng góp 2 × 2.0 = 4.0
+  GPA học kỳ = (9.0 + 16.0 + 4.0) / (3 + 4 + 2) = 29.0 / 9 ≈ 3.22
+
+Lưu ý:
+- Các môn học lại: điểm mới thay thế điểm cũ khi tính GPA tích lũy.
+- Các môn được miễn giảm (transfer credit) được tính với điểm C (2.0) mặc định nếu không có điểm tương đương.
+
+===========================================================
+XẾP LOẠI HỌC LỰC
+===========================================================
+
+GPA tích lũy cuối khóa:
+  GPA 3.60 - 4.00 : Xuất sắc (Excellent)
+  GPA 3.20 - 3.59 : Giỏi (Very Good)
+  GPA 2.50 - 3.19 : Khá (Good)
+  GPA 2.00 - 2.49 : Trung bình (Average)
+  GPA dưới 2.00   : Yếu (Below Average) — không đủ điều kiện nhận bằng
+
+===========================================================
+HỌC BỔNG DỰA TRÊN GPA
+===========================================================
+
+Học bổng khuyến khích học tập được xét mỗi học kỳ dựa trên:
+1. GPA học kỳ vừa qua đạt từ 3.20 trở lên (tương đương loại Giỏi).
+2. Không có điểm F trong học kỳ.
+3. Đã đăng ký đủ số tín chỉ tối thiểu (tối thiểu 14 tín chỉ/học kỳ).
+4. Không bị cảnh báo học vụ hoặc kỷ luật.
+
+Mức học bổng:
+  GPA 3.60 - 4.00 : Loại 1 — 100% học phí học kỳ tiếp theo
+  GPA 3.20 - 3.59 : Loại 2 — 50% học phí học kỳ tiếp theo
+  GPA đặc biệt xuất sắc (top 5% toàn trường): thêm 2.000.000 đồng tiền mặt
+
+===========================================================
+ĐIỀU KIỆN TỐT NGHIỆP
+===========================================================
+
+Sinh viên đủ điều kiện tốt nghiệp khi:
+1. Hoàn thành đủ số tín chỉ yêu cầu của chương trình đào tạo (thường 120-150 tín chỉ).
+2. GPA tích lũy toàn khóa đạt từ 2.00 trở lên (hệ 4).
+3. Đạt chuẩn đầu ra ngoại ngữ (TOEIC 450 hoặc tương đương).
+4. Đạt chuẩn đầu ra tin học (Chứng chỉ IC3 hoặc tương đương).
+5. Hoàn thành chương trình giáo dục thể chất và quốc phòng.
+6. Không có nợ học phí với nhà trường.
